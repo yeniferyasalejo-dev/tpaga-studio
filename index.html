@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TPaga Studio</title>
+  <meta name="description" content="TPaga Studio es un fintech builder modular que te permite configurar, visualizar y solicitar el desarrollo de tu fintech.">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            teal: {
+              DEFAULT: '#1BA799',
+              50: 'rgba(27, 167, 153, 0.1)',
+              70: 'rgba(27, 167, 153, 0.7)',
+              200: 'rgba(27, 167, 153, 0.2)',
+            },
+            purple: {
+              DEFAULT: '#8C4DCB',
+              50: 'rgba(140, 77, 203, 0.1)',
+              200: 'rgba(140, 77, 203, 0.2)',
+            },
+            dark: '#171C26',
+            secondary: '#5E6778',
+            surface: '#F9FAFB',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+  </style>
+</head>
+<body class="bg-surface text-dark min-h-screen">
+
+  <!-- Navbar -->
+  <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+      <div class="flex items-center gap-2">
+        <img src="assets/tpaga-logo.png" alt="TPaga Studio" class="w-9 h-9 rounded">
+        <span class="font-display font-semibold text-lg text-dark">TPaga Studio</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <button class="flex items-center gap-2 px-4 py-2 text-sm font-medium text-dark border border-gray-200 rounded-lg hover:bg-gray-50 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          Asistente
+        </button>
+        <button class="flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-teal rounded-lg hover:opacity-90 transition">
+          Ir al Constructor
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-20 pb-24 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-50 text-teal text-sm font-medium mb-8">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        Fintech Builder Modular para LATAM
+      </div>
+      <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-bold text-gray-300 leading-tight mb-6">
+        <span>Construye tu </span>
+        <span class="text-teal">Fintech</span>
+        <span> en minutos</span>
+      </h1>
+      <p class="max-w-2xl mx-auto text-secondary text-lg mb-10">
+        TPaga Studio es un fintech builder modular que te permite configurar, visualizar y solicitar el desarrollo de tu fintech. Sin c&oacute;digo, sin complicaciones.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <button class="flex items-center gap-2 px-6 py-3 text-sm font-medium text-dark bg-teal-50 rounded-xl hover:bg-teal-200 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          Explorar con el Asistente
+        </button>
+        <button class="flex items-center gap-2 px-6 py-3 text-sm font-medium text-white bg-teal rounded-xl hover:opacity-90 transition">
+          Ir al Constructor
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- Demo Video Section -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-24">
+      <div class="text-center mb-10">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-50 text-teal text-sm font-medium mb-4">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          Demo en video
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-dark mb-3">Mira c&oacute;mo funciona el Fintech Builder</h2>
+        <p class="text-secondary text-lg">Construye, personaliza y visualiza tu fintech en minutos.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start">
+        <div class="lg:col-span-3">
+          <div class="rounded-2xl overflow-hidden bg-gray-900 shadow-xl">
+            <video controls class="w-full aspect-video" preload="metadata">
+              <source src="assets/fintech-builder-demo.mp4" type="video/mp4">
+              Tu navegador no soporta video HTML5.
+            </video>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 space-y-6">
+          <div class="p-5 rounded-xl border-2 border-teal-200 bg-teal-50">
+            <p><span class="font-semibold text-dark">Demo guiado:</span> <span class="text-secondary">selecciona m&oacute;dulos, configura servicios y mira c&oacute;mo se ver&aacute; la experiencia final para tus usuarios.</span></p>
+          </div>
+          <ul class="space-y-3">
+            <li class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-teal flex-shrink-0"></span>
+              <span class="text-dark">Cat&aacute;logo de m&oacute;dulos listos para usar</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-teal flex-shrink-0"></span>
+              <span class="text-dark">Vista previa interactiva del celular</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-teal flex-shrink-0"></span>
+              <span class="text-dark">Reordena y personaliza el Home</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-teal flex-shrink-0"></span>
+              <span class="text-dark">Solicita desarrollo en 1 clic</span>
+            </li>
+          </ul>
+          <button class="w-full flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-medium text-white bg-teal rounded-xl hover:opacity-90 transition">
+            Probar el Builder
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Agent Section -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-24">
+      <div class="rounded-2xl p-8 sm:p-12 relative overflow-hidden" style="background: linear-gradient(135deg, rgba(140,77,203,0.15) 0%, rgba(27,167,153,0.10) 50%, rgba(140,77,203,0.10) 100%);">
+        <div class="flex flex-col lg:flex-row items-start justify-between gap-8">
+          <div class="flex-1">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-50 text-purple text-xs font-semibold tracking-wide uppercase mb-4">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              Nuevo &middot; Premium Feature
+            </div>
+            <div class="flex items-start gap-4 mb-4">
+              <div class="w-14 h-14 rounded-2xl bg-teal flex items-center justify-center flex-shrink-0">
+                <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+              </div>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold text-dark leading-tight">AI Agent &mdash; Tu asistente personal en la wallet</h2>
+            </div>
+            <p class="text-secondary text-base leading-relaxed max-w-2xl">
+              Integra un asistente conversacional dentro de tu fintech para que tus usuarios puedan <span class="font-semibold text-dark">pagar, consultar saldos, recargar, revisar movimientos y resolver dudas</span> con lenguaje natural. Sin men&uacute;s complejos, sin fricci&oacute;n.
+            </p>
+          </div>
+          <button class="flex items-center gap-2 px-6 py-3.5 text-sm font-medium text-white bg-teal rounded-xl hover:opacity-90 transition flex-shrink-0">
+            Agregar AI Agent
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-24">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-dark text-center mb-12">&iquest;C&oacute;mo funciona?</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Step 1 -->
+        <div class="relative bg-white rounded-2xl border border-gray-100 p-8 text-center shadow-sm">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-teal text-white text-sm font-bold flex items-center justify-center">1</div>
+          <div class="w-12 h-12 mx-auto mb-4 rounded-xl bg-teal-50 flex items-center justify-center">
+            <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-dark mb-2">Elige tus m&oacute;dulos</h3>
+          <p class="text-secondary text-sm">Selecciona de nuestro cat&aacute;logo de 17+ m&oacute;dulos los que necesita tu billetera.</p>
+        </div>
+        <!-- Step 2 -->
+        <div class="relative bg-white rounded-2xl border border-gray-100 p-8 text-center shadow-sm">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-teal text-white text-sm font-bold flex items-center justify-center">2</div>
+          <div class="w-12 h-12 mx-auto mb-4 rounded-xl bg-teal-50 flex items-center justify-center">
+            <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 5a7 7 0 017 7 7 7 0 01-7 7 7 7 0 01-7-7 7 7 0 017-7z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-dark mb-2">Visualiza en tiempo real</h3>
+          <p class="text-secondary text-sm">Ve c&oacute;mo se ver&aacute; tu app con los m&oacute;dulos seleccionados antes de desarrollar.</p>
+        </div>
+        <!-- Step 3 -->
+        <div class="relative bg-white rounded-2xl border border-gray-100 p-8 text-center shadow-sm">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-teal text-white text-sm font-bold flex items-center justify-center">3</div>
+          <div class="w-12 h-12 mx-auto mb-4 rounded-xl bg-teal-50 flex items-center justify-center">
+            <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-dark mb-2">Solicita el desarrollo</h3>
+          <p class="text-secondary text-sm">Env&iacute;a tu configuraci&oacute;n y nuestro equipo comienza a construir tu billetera.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modules Section -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-24">
+      <div class="text-center mb-10">
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-dark mb-3">M&oacute;dulos disponibles</h2>
+        <p class="text-secondary text-lg">M&aacute;s de 19 m&oacute;dulos organizados en 5 categor&iacute;as para armar tu billetera ideal.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Core -->
+        <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center">
+              <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-dark">Core</h3>
+            <span class="text-xs font-semibold text-teal bg-teal-50 px-2 py-0.5 rounded-full">4</span>
+          </div>
+          <p class="text-secondary text-sm mb-1">Autenticaci&oacute;n, notificaciones y analytics</p>
+          <p class="text-teal text-sm">Ej: Autenticaci&oacute;n</p>
+        </div>
+        <!-- Pagos -->
+        <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center">
+              <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-dark">Pagos</h3>
+            <span class="text-xs font-semibold text-teal bg-teal-50 px-2 py-0.5 rounded-full">7</span>
+          </div>
+          <p class="text-secondary text-sm mb-1">QR, transferencias, recargas y m&aacute;s</p>
+          <p class="text-teal text-sm">Ej: Recarga de Celular</p>
+        </div>
+        <!-- AI -->
+        <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center">
+              <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-dark">AI</h3>
+            <span class="text-xs font-semibold text-teal bg-teal-50 px-2 py-0.5 rounded-full">1</span>
+          </div>
+          <p class="text-secondary text-sm mb-1">Asistente conversacional dentro de la wallet</p>
+          <p class="text-teal text-sm">Ej: AI Agent</p>
+        </div>
+        <!-- Financiero -->
+        <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center">
+              <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-dark">Financiero</h3>
+            <span class="text-xs font-semibold text-teal bg-teal-50 px-2 py-0.5 rounded-full">4</span>
+          </div>
+          <p class="text-secondary text-sm mb-1">Cr&eacute;ditos, seguros y apuestas</p>
+          <p class="text-teal text-sm">Ej: Cr&eacute;dito / Pr&eacute;stamos</p>
+        </div>
+        <!-- Seguridad -->
+        <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center">
+              <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-dark">Seguridad</h3>
+            <span class="text-xs font-semibold text-teal bg-teal-50 px-2 py-0.5 rounded-full">3</span>
+          </div>
+          <p class="text-secondary text-sm mb-1">KYC, encriptaci&oacute;n y compliance</p>
+          <p class="text-teal text-sm">Ej: Encriptaci&oacute;n E2E</p>
+        </div>
+        <!-- Extras -->
+        <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center">
+              <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-dark">Extras</h3>
+            <span class="text-xs font-semibold text-teal bg-teal-50 px-2 py-0.5 rounded-full">0</span>
+          </div>
+          <p class="text-secondary text-sm mb-1">M&oacute;dulos adicionales y personalizados</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-100 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <img src="assets/tpaga-logo.png" alt="TPaga Studio" class="w-7 h-7 rounded">
+        <span class="font-display font-semibold text-dark">TPaga Studio</span>
+      </div>
+      <p class="text-secondary text-sm">&copy; 2026 TPaga Studio. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
